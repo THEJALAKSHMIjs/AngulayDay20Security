@@ -1,0 +1,17 @@
+<div class="html-container">
+
+  <h2>Dynamic HTML Renderer</h2>
+
+  <textarea [(ngModel)]="userHtml" rows="5"></textarea>
+
+  <h3>Unsafe Output (Risky)</h3>
+  <div class="box" [innerHTML]="userHtml"></div>
+
+  <button (click)="renderSafe()">Render Safe</button>
+
+  <h3>Safe Output (Sanitized)</h3>
+  <div class="box safe" [innerHTML]="safeHtml"></div>
+
+  <br>
+  <a routerLink="/dashboard">Back to Dashboard</a>
+</div>
